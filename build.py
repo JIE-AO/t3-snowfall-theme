@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Build the distributable theme using independently drawn crystal networks.
+
+SPDX-License-Identifier: GPL-3.0-only
+Copyright (C) 2026 JIE-AO. Modified 2026-12-05.
+The base palette derives from the Obsidian Prism T3 port; see NOTICE.
 Python standard library only. No application code or external assets are used.
 """
 from pathlib import Path
@@ -9,7 +13,7 @@ ROOT=Path(__file__).resolve().parent
 
 def frost(size,seed,side):
     rng=random.Random(seed)
-    bits=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">', '<defs><radialGradient id="mist" cx="0" cy="0" r="100%"><stop stop-color="#d0e1f2" stop-opacity=".105"/><stop offset=".55" stop-color="#c5dbf0" stop-opacity=".025"/><stop offset="1" stop-color="#c5dbf0" stop-opacity="0"/></radialGradient><radialGradient id="rim" cx="0" cy="0" r="100%"><stop stop-color="#e6f2ff" stop-opacity=".35"/><stop offset="1" stop-color="#e6f2ff" stop-opacity="0"/></radialGradient></defs>']
+    bits=[f'<!-- SPDX-License-Identifier: GPL-3.0-only; Copyright (C) 2026 JIE-AO; modified 2026-12-05; see NOTICE. --><svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 {size} {size}">', '<defs><radialGradient id="mist" cx="0" cy="0" r="100%"><stop stop-color="#d0e1f2" stop-opacity=".105"/><stop offset=".55" stop-color="#c5dbf0" stop-opacity=".025"/><stop offset="1" stop-color="#c5dbf0" stop-opacity="0"/></radialGradient><radialGradient id="rim" cx="0" cy="0" r="100%"><stop stop-color="#e6f2ff" stop-opacity=".35"/><stop offset="1" stop-color="#e6f2ff" stop-opacity="0"/></radialGradient></defs>']
     transform=f'translate({size} 0) scale(-1 1)' if side=='right' else f'translate(0 {size}) scale(1 -1)'
     bits += [f'<g transform="{transform}">',f'<rect width="{size}" height="{size}" fill="url(#mist)"/>']
     # Small, disconnected triangular ice facets; density decays away from the corner.

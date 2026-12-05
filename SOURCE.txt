@@ -1,0 +1,22 @@
+Snowfall 1.0.1 — corresponding source and notices
+Modified 2026-12-05 by JIE-AO. Combined distribution: GPL-3.0-only.
+
+The complete Snowfall-Theme-v1.0.1.zip release includes all source files:
+- src/base-theme.json: editable theme palette and winter CSS/SVG source.
+- build.py: independent crystal artwork generator and theme builder.
+- assets/frost-left.svg and assets/frost-right.svg: editable generated artwork.
+- preview.html: standalone illustration source, not an app screenshot.
+- LICENSE, NOTICE, THIRD_PARTY_NOTICES.md and licenses/upstream/*: legal notices.
+
+Build with Python 3.10+ (standard library only): python3 build.py
+The theme consumes snowfall.json. snowfall.css is the same CSS supplied for inspection.
+No upstream runtime injectors, bridges, mascots, telemetry or application binaries
+are needed to build or install this distribution.
+
+Equivalent source and license copies are available from the same release page:
+https://github.com/JIE-AO/t3-snowfall-theme/releases/tag/v1.0.1
+https://github.com/JIE-AO/t3-snowfall-theme/tree/v1.0.1
+
+Original Obsidian Prism: RMvdesi — https://github.com/RMvdesi/obsidian-prism
+T3 port: 1033573017-byte — https://github.com/1033573017-byte/t3-obsidian-prism
+This is an unofficial derivative; no endorsement is implied. See NOTICE.

@@ -1,0 +1,24 @@
+{
+  "distribution": "Snowfall · 雪夜",
+  "release": "1.0.1",
+  "license": "GPL-3.0-only",
+  "modified": "2026-12-05",
+  "maintainer": "JIE-AO",
+  "upstream": {
+    "repository": "https://github.com/1033573017-byte/t3-obsidian-prism",
+    "commit": "937ac8b6aa6074cff4d7f2808e3406a9213ef926",
+    "file": "themes/obsidian-prism.json",
+    "port_author": "1033573017-byte",
+    "original_author": "RMvdesi",
+    "original_repository": "https://github.com/RMvdesi/obsidian-prism",
+    "retained_scope": "Theme palette configuration; no upstream runtime modules."
+  },
+  "notice_files": [
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md",
+    "licenses/upstream/NOTICE",
+    "licenses/upstream/LICENSE",
+    "licenses/upstream/THIRD_PARTY_NOTICES.md"
+  ]
+}
