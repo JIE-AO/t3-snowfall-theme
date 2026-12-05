@@ -14,7 +14,7 @@ A quiet winter theme for **T3 Code** — subtle snowfall, a thin snow ridge, and
 
 ## Download & install / 下载与安装
 
-1. Download the **[complete release ZIP](https://github.com/JIE-AO/t3-snowfall-theme/releases/latest/download/Snowfall-Theme-v1.0.1.zip)** and extract it. It includes the theme, full corresponding source and license notices. Import `snowfall.json` from that folder. The [JSON](https://github.com/JIE-AO/t3-snowfall-theme/releases/latest/download/snowfall.json) and legal documents are also available individually on the same release page.
+1. Download the **[complete release ZIP](https://github.com/JIE-AO/t3-snowfall-theme/releases/download/v1.0.1/Snowfall-Theme-v1.0.1.zip)** and extract it. It includes the theme, full corresponding source and license notices. Import `snowfall.json` from that folder. The [JSON](https://github.com/JIE-AO/t3-snowfall-theme/releases/download/v1.0.1/snowfall.json) and legal documents are also available individually on the same release page.
 2. In T3 Code open **Settings → Appearance → Add a theme**.
 3. Choose the JSON file under **“or import a file” → Choose files**, then **Add theme**.
 4. Select **Snowfall · 雪夜** and use **Dark** appearance.
